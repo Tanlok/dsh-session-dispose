@@ -1,10 +1,30 @@
+<div align="center">
+  <img width="120" height="120" alt="Closure" src="https://github.com/user-attachments/assets/822170d4-632f-40c2-a91a-64fd129758ab" />
+
 # dsh-session-dispose
 
-<img width="120" height="120" alt="Closure" src="https://github.com/user-attachments/assets/822170d4-632f-40c2-a91a-64fd129758ab" />
-
-**English**: [README.en.md](README.en.md) | **中文**: [README.md](README.md)
-
 给 [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness)（DSH）加一个「删除会话」动作：在会话右键菜单里单独删掉某一条对话，不必把整个工作区一起删。
+
+**简体中文** | [English](README.en.md)
+
+  <img alt="许可证" src="https://img.shields.io/badge/license-MIT-263146?style=flat-square">
+  <img alt="DSH" src="https://img.shields.io/badge/DSH-%5E0.3.0--rc.2-4b6fff?style=flat-square">
+  <a href="https://github.com/Tanlok/dsh-session-dispose/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/Tanlok/dsh-session-dispose?style=flat-square&color=f0a441"></a>
+
+</div>
+
+---
+
+## 效果
+
+<div align="center">
+  <img src="docs/images/session-menu.png" alt="会话右键菜单中的「删除会话」" width="300">
+  <img src="docs/images/delete-dialog.png" alt="删除会话确认框" width="520">
+</div>
+
+<div align="center">
+  <sub>左：会话右键菜单底部的「删除会话」 · 右：删除前的确认框</sub>
+</div>
 
 ## 功能
 

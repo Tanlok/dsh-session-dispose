@@ -36,7 +36,8 @@
     "cordis.patch.yml",
     "locale/*.json",
     "docs",
-    "icon.svg"
+    "icon.svg",
+    "screenshots.json"
   ],
   "dsh": {
     "bundle": {
