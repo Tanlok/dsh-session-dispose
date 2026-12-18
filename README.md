@@ -1,5 +1,5 @@
 <div align="center">
-  <img width="120" height="120" alt="Closure" src="https://github.com/user-attachments/assets/822170d4-632f-40c2-a91a-64fd129758ab" />
+  <img width="160" height="160" alt="Closure" src="https://github.com/user-attachments/assets/822170d4-632f-40c2-a91a-64fd129758ab" />
 
 # dsh-session-dispose
 
