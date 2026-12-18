@@ -1,4 +1,5 @@
 # dsh-session-dispose
+<img width="120" height="120" alt="Closure" src="https://github.com/user-attachments/assets/822170d4-632f-40c2-a91a-64fd129758ab" />
 
 **English**: [README.en.md](README.en.md) | **中文**: [README.md](README.md)
 
@@ -41,19 +42,6 @@ Reload the plugin (or restart DSH), then open a session's context menu to see **
 - Built for DSH `0.3.0-rc.2` (`engines.dsh: ^0.3.0-rc.2`)
 - Only the bundled JSONL session storage backend is supported
 - Available only on the desktop / local Web GUI same-origin route
-
-## Tests
-
-```sh
-node test/host.test.mjs           # delete flow, refusals, path guard
-node test/retire.test.mjs         # retiring a live Agent
-node test/service-access.test.mjs # service lookup in a real Cordis context
-node test/client.test.mjs         # menu and dialog wiring
-```
-
-61 checks across four suites, all passing.
-
-## Docs
 
 - [docs/DETAIL.md](docs/DETAIL.md) — English details (features, limits, API)
 - [docs/DETAIL.zh.md](docs/DETAIL.zh.md) — 中文详情
