@@ -1,5 +1,7 @@
 # dsh-session-dispose
 
+<img width="120" height="120" alt="Closure" src="https://github.com/user-attachments/assets/822170d4-632f-40c2-a91a-64fd129758ab" />
+
 **English**: [README.en.md](README.en.md) | **中文**: [README.md](README.md)
 
 给 [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness)（DSH）加一个「删除会话」动作：在会话右键菜单里单独删掉某一条对话，不必把整个工作区一起删。
@@ -41,17 +43,6 @@ https://github.com/Tanlok/dsh-session-dispose
 - 适配 DSH `0.3.0-rc.2`（`engines.dsh: ^0.3.0-rc.2`）
 - 只支持安装自带的 JSONL 会话存储后端
 - 仅桌面端 / 本机 Web GUI 的同源路由可用
-
-## 测试
-
-```sh
-node test/host.test.mjs           # 删除流程、拒绝分支、路径防护
-node test/retire.test.mjs         # 活跃 Agent 退休
-node test/service-access.test.mjs # 真实 Cordis 上下文下的服务查找与活跃会话删除
-node test/client.test.mjs         # 菜单与确认框接线
-```
-
-四套共 61 项，全部通过。
 
 ## 文档
 
