@@ -1,0 +1,53 @@
+{
+  "name": "dsh-session-dispose",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Delete a single session from its context menu in DeepSeek Harness · DSH 插件：在会话右键菜单里单独删除某个会话，不必整个工作区一起删。",
+  "license": "MIT",
+  "author": "Tanlok",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Tanlok/dsh-session-dispose.git"
+  },
+  "homepage": "https://github.com/Tanlok/dsh-session-dispose#readme",
+  "bugs": {
+    "url": "https://github.com/Tanlok/dsh-session-dispose/issues"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "session",
+    "delete"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.2"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-context-menu"
+      ]
+    }
+  }
+}

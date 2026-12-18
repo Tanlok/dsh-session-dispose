@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Delete session",
+    "description": "Delete a single session from its context menu, without deleting the whole workspace. A confirmation dialog asks first; a session that is running work can be stopped and then deleted.",
+    "detail": "docs/DETAIL.md"
+  }
+}

@@ -1,0 +1,8 @@
+# dsh-session-dispose bundle patch.
+#
+# One Host row mounts the route; the browser half rides the same row because
+# package.json's dsh.client names this bare package. The row id also names the
+# Client locale namespace, so keep them identical.
+- insert:
+    - id: session-dispose
+      name: 'dsh-session-dispose'
